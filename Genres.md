@@ -1,5 +1,4 @@
-## Genres
-(neue Variante)
+### Movie/Television-Genres
 
 * 0 = (Undefined)
 * 1 = Adventure
@@ -29,7 +28,7 @@
 * 25 = War
 * 26 = Western
 
-## Show-Genres
+### Show-Genres
 * 0 = (Undefined)
 * 1 = Art / Vaudeville
 * 2 = Charity
@@ -49,7 +48,7 @@
 * 16 = Talent
 * 17 = Talk
 
-## Magazine-Genres
+### Magazine-Genres
 * 0 = (Undefined)
 * 1 = Culture
 * 2 = Economy
