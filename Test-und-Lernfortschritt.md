@@ -17,3 +17,5 @@ Eher fündig, bei Fragen, wie ich damit umgehen soll, finde ich hier:
 https://help.github.com/
 
 Freilich auf englisch.
+
+Das mit dem Text editieren funktioniert zumindest;)
