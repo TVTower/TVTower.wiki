@@ -21,4 +21,4 @@ _(Wird auf Basis der Ausstrahlungs-Attraktivität für jeden Block neu berechnet
 - 10. Nachrichteneinfluss _(%-Mod)_
 
 
-_Die Block-Attraktivität ist schlussendlich der Attraktivitätswert, welcher für die Quotenberechnung der Quote für diese Stunde (bzw. diesen Block) verwendet wird._
+_Die Block-Attraktivität ist schlussendlich der Attraktivitätswert, welcher für die Berechnung der Quote für diese Stunde (bzw. diesen Block) verwendet wird._
