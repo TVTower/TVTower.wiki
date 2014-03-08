@@ -1,1 +1,4 @@
-Welcome to the TVTower wiki!
+Folgende Unterseiten sind derzeit verfuegbar:
+
+* [Genres](Genres)
+* [Sendungsattraktivität](Sendungsattraktivität)
