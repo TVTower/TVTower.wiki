@@ -5,36 +5,67 @@
 ------------------
 
 Spielstart
+
 Willkomen bei MadTV
+
 Spielbeginn
+
 Der erste Tag
+
 Das eigene Büro
+
 Die Programmschablone
+
 Das Controlcenter
+
 Einschaltquotengraphen
+
 Das Sender-Image
+
 Quoten
+
 Der Kontoauszug
+
 Die Landkarte - Sendetürme
+
 Das Wandbild - Spielstände
+
 Der Chef
+
 Betty Botterblom
+
 Der Pförtner
+
 Der Nachrichtenraum
+
 Die Filmagentur
+
 Die Drehbuchagentur
+
 Die Werbeagentur
+
 Der Supermarkt
+
 Die Studios
+
 Das Archiv
+
 Der Makler
+
 Die Hinweistafel
+
 Produktionskategorien
+
 Eigenproduktionen
+
 Die `Sammys'
+
 Spielende
+
 Spielsteuerung
+
 Credits
+
 
 ----------------------------------------------------------------------------
 
