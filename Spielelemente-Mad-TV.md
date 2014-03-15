@@ -5,36 +5,36 @@ Bei Mad TV vorhandene Räume:
 **direkt für die Spieler** (für TVT analog 4-fach = 16 Räume)
 
 
-Büro*
+- Büro*
 
-Nachrichtenstudio*
+- Nachrichtenstudio*
 
-Filmarchiv*
+- Filmarchiv*
 
-Produktionsstudio*
+- Produktionsstudio*
 
 
 
 **mit Handlungsmöglichkeiten** (8)
 
 
-Chef
+- Chef
 
-Betty
+- Betty
 
-Filmagentur
+- Filmagentur
 
-Werbeagentur
+- Werbeagentur
 
-Drehbuchagentur
+- Drehbuchagentur
 
-Makler
+- Makler
 
-Supermarkt
+- Supermarkt
 
-Pförtner
+- Pförtner
 
-Hinweistafel
+- Hinweistafel
 
 
 
