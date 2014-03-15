@@ -41,34 +41,34 @@ Bei Mad TV vorhandene Räume:
 **ohne Handlungsmöglichkeit** (10):
 
 
-VR Duban
+- VR Duban
 
-FR Duban
+- FR Duban
 
-Psychiater
+- Psychiater
 
-Wäscherei
+- Wäscherei
 
-Bio-Control
+- Bio-Control
 
-Nichtraucherliga
+- Nichtraucherliga
 
-Raucherlobby
+- Raucherlobby
 
-Waffenlobby
+- Waffenlobby
 
-Peacebrothers
-
-
+- Peacebrothers
 
 
-weitere Spielelemente:
 
 
-Hausmeister
+**weitere Spielelemente:**
 
-Terroristen
 
-Gerichtsvollzieher
+- Hausmeister
+
+- Terroristen
+
+- Gerichtsvollzieher
 
 
