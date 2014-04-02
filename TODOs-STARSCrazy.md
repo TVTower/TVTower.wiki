@@ -4,6 +4,7 @@
 3. Trailer: Berechnung des Trailer-Bonus verfeinern. Wie viele Zuschauer habe ich per Trailer erreicht.
 4. News-Mod ausbalancieren
 5. Quotenberechnung: Schnittstelle bereitstellen um die Berechnung zu manipulieren (durch z.B. News)
+6. Broadcast-Feedback-Klasse
 
 ## Daten-Import & Datenbank V3
 1. Datenbank-Format V3: Vorschlag zum erweiterten Datenbankformat (durch Import-Erweiterungen) unterbreiten.
