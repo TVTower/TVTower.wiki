@@ -1,10 +1,11 @@
 ## Quotenberechnung
 1. [Erledigt] Sender-Image: Grundlagen implementieren. Image pro Zielgruppe! Veränderung nach Ausstrahlung!
-2. Popularität/Trend: Überpürfen ob Ausstrahlungen die Genre-Popularität ausreichend beeinflusst (Balancing)
+2. Popularität/Trend: Überprüfen ob Ausstrahlungen die Genre-Popularität ausreichend beeinflusst (Balancing)
 3. Trailer: Berechnung des Trailer-Bonus verfeinern. Wie viele Zuschauer habe ich per Trailer erreicht.
-4. News-Mod ausbalancieren
+4. News-Mod ausbalancieren (ist vielleicht wegen Aufgabe 7 nicht mehr nötig)
 5. Quotenberechnung: Schnittstelle bereitstellen um die Berechnung zu manipulieren (durch z.B. News)
 6. [in Arbeit] Broadcast-Feedback-Klasse
+7. Audience-Flow und News-Einfluss auf den SequenceEffect (die neue Idee) umstellen.
 
 ## Daten-Import & Datenbank V3
 1. [in Arbeit] Datenbank-Format V3: Vorschlag zum erweiterten Datenbankformat (durch Import-Erweiterungen) unterbreiten.
