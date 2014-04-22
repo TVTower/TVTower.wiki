@@ -7,6 +7,11 @@
 6. [in Arbeit] Broadcast-Feedback-Klasse
 7. Audience-Flow und News-Einfluss auf den SequenceEffect (die neue Idee) umstellen.
 
+### Weiteres
+8. Serientreue
+9. Serien-Sendeplatzbonus
+10. TV-Premiere
+
 ## Daten-Import & Datenbank V3
 1. [in Arbeit] Datenbank-Format V3: Vorschlag zum erweiterten Datenbankformat (durch Import-Erweiterungen) unterbreiten.
 2. Import final durchführen
