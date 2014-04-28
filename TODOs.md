@@ -1,3 +1,5 @@
 - Bettys "Kultur Heute"
 - "Im Trend"
 - Terroristen
+- Generalschlüssel
+- Gegner werfen einen raus, wenn du in ihren Räumen bist.
