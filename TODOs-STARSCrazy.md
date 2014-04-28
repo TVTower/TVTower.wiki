@@ -6,6 +6,7 @@
 5. Quotenberechnung: Schnittstelle bereitstellen um die Berechnung zu manipulieren (durch z.B. News)
 6. [in Arbeit] Broadcast-Feedback-Klasse
 7. Audience-Flow und News-Einfluss auf den SequenceEffect (die neue Idee) umstellen.
+8. Schauspieler-Popularität hat Einfluss auf die Quote.
 
 ### Weiteres
 8. Serientreue
