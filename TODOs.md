@@ -1,5 +1,6 @@
 - Bettys "Kultur Heute"
 - "Im Trend"
-- Terroristen
+- ~~Terroristen~~ (Stand v0.2.2: enthalten)
 - Generalschlüssel
-- Gegner werfen einen raus, wenn du in ihren Räumen bist.
+- ~~Gegner werfen einen raus, wenn du in ihren Räumen bist.~~ (Stand v0.2.2: Spieler werfen gegnerische Spieler aus sendereigenen Raeumen)
+- Eigenproduktion (~~Drehbuecher~~, Einkaufsliste, Produktion + "Qualitaetsberechnung")
