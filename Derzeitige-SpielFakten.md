@@ -1,3 +1,6 @@
+###Derzeizige Fakten des Spiels
+Dieser Bereich soll/kann vorerst dazu dienen, um Fakten des Spiels - wie gewisse dinge Funktionieren etc. - nieder zu schreiben.
+
 ####Auf was ist zu Achten
 
 #####Schön Runden oder auch RoundToBeautiful:
@@ -10,3 +13,4 @@ Zum Beispiel kann man, wenn man ein Werbespot in der *.xml anlegt, keinen Wert E
 Um das erneut zu bemerken, habe ich leider mal wieder sinnlos viel Zeit verblämbert :)
 
 Stand 31.05.2015 ~s~
+Funktion zu finden in: TVTower/source/basefunctions.bmx
