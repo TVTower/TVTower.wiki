@@ -1,6 +1,6 @@
-##Auf was ist zu Achten
+####Auf was ist zu Achten
 
-###Schön Runden oder auch RoundToBeautiful:
+#####Schön Runden oder auch RoundToBeautiful:
 
 Da ich nun wieder über diese Falle gestolpert bin notiere ich das hier mal.
 In TVTower werden die Werte auf Schöne Werte gerundet, dies aber nicht Mathematisch Korrekt und es gibt dann Werte auf die man nicht Runden kann.
