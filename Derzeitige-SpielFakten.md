@@ -9,4 +9,4 @@ Zum Beispiel kann man, wenn man ein Werbespot in der *.xml anlegt, keinen Wert E
 
 Um das erneut zu bemerken, habe ich leider mal wieder sinnlos viel Zeit verblämbert :)
 
-Stand 31.05.2015
+Stand 31.05.2015 ~s~
