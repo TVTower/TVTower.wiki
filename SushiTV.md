@@ -23,4 +23,4 @@ hier einfach nur Zeug um TVTower herrum - was ich so denke - sozusagen als pers�
 
   -> Wenn Verschiedene Dinge des Spiels bissel Ausbalanciert sind, dann rennt vielleicht auch nicht jeder zuerst zum Filmmakler - ein anderer vielleicht zuerst zum Werbemakler - oder ....
 
-  -> bzw. müssten in der Database einfach auch mehr als genug Filme zur verfügug stehen, so das da keiner echt benachteiligt wird zu anfang
+  -> bzw. müssten in der Database einfach auch mehr als genug Filme zur Verfügung stehen, so das da keiner echt benachteiligt wird zu anfang
