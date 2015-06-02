@@ -12,7 +12,9 @@ hier einfach nur Zeug um TVTower herrum - was ich so denke - sozusagen als pers�
 #####Spielstart - Filme, Werbung, Geld
 
 *Bedarf einer Grundlegenden Überarbeitung
+
 *derzeit werden beim Start des Spiels auch Werbespots an den Spielerverteilt, wenn minImage nicht erfüllt ist.
+
 *Um den Start des Spiels möglichst gleich für die Spieler zu gestalten habe ich derzeit eigentlich nur 1ne Idee: Man nehme eine Film-Serie (Krieg der Sterne, Rocky, Twilight, Herr der Ringe oder was auch immer) wo man sagen könnte das die Werte eines Einzelfilm der Serie/Saga (Tempo,Kritik,Kasse,Preis - Genre wird wohl gleich sein) identisch sind, und macht sie dann gleich, und diese werden an die Spieler Verteilt.
 
 ^^ich weiss, die Pfandflaschensammler wieder ;)
@@ -22,4 +24,3 @@ hier einfach nur Zeug um TVTower herrum - was ich so denke - sozusagen als pers�
   -> Wenn Verschiedene Dinge des Spiels bissel Ausbalanciert sind, dann rennt vielleicht auch nicht jeder zuerst zum Filmmakler - ein anderer vielleicht zuerst zum Werbemakler - oder ....
 
   -> bzw. müssten in der Database einfach auch mehr als genug Filme zur verfügug stehen, so das da keiner echt benachteiligt wird zu anfang
-
