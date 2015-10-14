@@ -1,59 +1,44 @@
-### Movie/Television-Genres
+The most current data could be found there: **source/game.gameconstants.bmx**
 
-* 0 = (Undefined)
-* 1 = Adventure
-* 2 = Action
-* 3 = Animation
-* 4 = Biography
-* 5 = Call-In
-* 6 = Crime
-* 7 = Comedy
-* 8 = Commercial
-* 9 = Documentary
-* 10 = Drama
-* 11 = Erotic
-* 12 = Family
-* 13 = Fantasy
-* 14 = History
-* 15 = Horror
-* 16 = Monumental
-* 17 = Music
-* 18 = Mystery
-* 19 = Romance
-* 20 = Sci-Fi
-* 21 = Show
-* 22 = Sport
-* 23 = Thriller
-* 24 = TV-Magazine
-* 25 = War
-* 26 = Western
+Die aktuellen Daten sind hier zu finden: **source/game.gameconstants.bmx**
+
+### Movie/Television-Genres (ProgrammeGenre)
+
+* 0 - Undefined / Sonstiges
+* 1 - Adventure / Abenteuer
+* 2 - Animation
+* 3 - Action
+* 4 - Crime / Krimi
+* 5 - Comedy / Komödie
+* 6 - Documentary / Dokumentation
+* 7 - Drama
+* 8 - Erotic / Erotik
+* 9 - Family / Familie
+* 10 - Fantasy / Phantastisch
+* 11 - History / Geschichte
+* 12 - Horror
+* 13 - Monumental
+* 14 - Mystery / "Unheimliches"
+* 15 - Romance / Liebesfilm
+* 16 - SciFi
+* 17 - Thriller
+* 18 - Western
+
 
 ### Show-Genres
-* 0 = (Undefined)
-* 1 = Art / Vaudeville
-* 2 = Charity
-* 3 = Comedy
-* 4 = Cooking
-* 5 = Educational / Experiments
-* 6 = Erotic
-* 7 = Family
-* 8 = Gala
-* 9 = Games / Quiz
-* 10 = Music
-* 11 = Ranking
-* 12 = Reality
-* 13 = Romance
-* 14 = Scripted Reality
-* 15 = Sport
-* 16 = Talent
-* 17 = Talk
+* 100 - Show: Generic / Show: Allgemein
+* 101 - Show: Politics / Show: Polit-Talks
+* 102 - Show: Music / Show: Musik
 
-### Magazine-Genres
-* 0 = (Undefined)
-* 1 = Culture
-* 2 = Economy
-* 3 = Gossip
-* 4 = Infotainment
-* 5 = Politics
-* 6 = Reportage
-* 7 = Special
+
+### Event-Genres
+* 200 - Event: Generic / Ereignisse: Allgemein
+* 201 - Event: Politics / Ereignisse: Politik (Wahlen, Reden, Bundestagsdebatten)
+* 202 - Event: Music / Ereignisse: Musik (Konzerte)
+* 203 - Event: Sport / Ereignisse: Sport (Fussball WM, Olympische Spiele)
+* 204 - Event: Showbiz / Ereignisse: Showbiz (Oscarverleihung, Golden Globes, Galaabende)
+
+
+### Feature-Genres
+* 300 - Feature: Generic / Reportage: Allgemein
+* 301 - Feature: YellowPress / Reportage: Klatsch/Tratsch
