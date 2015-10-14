@@ -1,5 +1,5 @@
 Folgende Unterseiten sind derzeit verfuegbar:
 
 * [Genres](Genres)
-* [ProgrammeDataFlags](ProgrammeData: Flags)
+* [ProgrammeData: Flags](ProgrammeDataFlags)
 * [Sendungsattraktivität](Sendungsattraktivität)
