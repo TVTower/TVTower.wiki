@@ -2,6 +2,8 @@ The most current data could be found there: **source/game.gameconstants.bmx**
 
 Die aktuellen Daten sind hier zu finden: **source/game.gameconstants.bmx**
 
+## Programme
+
 ### Movie/Television-Genres (ProgrammeGenre)
 
 * 0 - Undefined / Sonstiges
@@ -29,6 +31,8 @@ Die aktuellen Daten sind hier zu finden: **source/game.gameconstants.bmx**
 * 100 - Show: Generic / Show: Allgemein
 * 101 - Show: Politics / Show: Polit-Talks
 * 102 - Show: Music / Show: Musik
+* 103 - Show: Talk
+* 104 - Show: Game
 
 
 ### Event-Genres
@@ -42,3 +46,12 @@ Die aktuellen Daten sind hier zu finden: **source/game.gameconstants.bmx**
 ### Feature-Genres
 * 300 - Feature: Generic / Reportage: Allgemein
 * 301 - Feature: YellowPress / Reportage: Klatsch/Tratsch
+
+## Nachrichten
+
+* 0 - Politik/Wirtschaft
+* 1 - Showbiz
+* 2 - Sport
+* 3 - Medien/Technik
+* 4 - Tagesgeschehen
+* 5 - Kultur

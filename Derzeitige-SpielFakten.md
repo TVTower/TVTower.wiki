@@ -1,9 +1,9 @@
-###Derzeitige Fakten des Spiels
+### Derzeitige Fakten des Spiels
 Dieser Bereich soll/kann vorerst dazu dienen, um Fakten des Spiels - wie gewisse dinge Funktionieren etc. - nieder zu schreiben.
 
-####Auf was ist zu Achten
+#### Auf was ist zu Achten
 
-#####Schön Runden oder auch RoundToBeautiful:
+##### Schön Runden oder auch RoundToBeautiful:
 
 Da ich nun wieder über diese Falle gestolpert bin notiere ich das hier mal.
 In TVTower werden die Werte auf Schöne Werte gerundet (wenn aktiviert), dies aber "nicht Mathematisch Korrekt" bzw. nicht so wie ich es erwartet hätte. Es gibt dann Werte auf die man nicht Runden kann.
