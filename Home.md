@@ -1,5 +1,3 @@
-Folgende Unterseiten sind derzeit verfuegbar:
+Die verfügbaren Seiten sind im Outline rechts nach Kategorie aufgelistet.
 
-* [Genres](Genres)
-* [ProgrammeData: Flags](ProgrammeDataFlags)
-* [Sendungsattraktivität](Sendungsattraktivität)
+Der Aufbau der Datenbank für Programme, Personen, etc. ist ausführlich im [Dokumentationsrepository](https://github.com/TVTower/Documentation) beschrieben.
