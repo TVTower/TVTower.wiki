@@ -1,10 +1,6 @@
 * [Home](Home)
-* Datenbank
-  * [Genres](Genres)
-  * [ProgrammaData: Flags](ProgrammeDataFlags)
-  * [Strukur Programme](XML-Structure-Programme-Licences)
 * Implementierung
-  *  [Sendungsattraktivität](Sendungsattraktivität)
+  * [Sendungsattraktivität](Sendungsattraktivität)
   * [Derzeitige Spielfakten](Derzeitige-SpielFakten)
 * persönliche Notizen
   * [SushiTV](SushiTV)
