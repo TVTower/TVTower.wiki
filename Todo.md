@@ -57,17 +57,6 @@ Option, ob automatisch gewaehlte Schauspieler "upgradefaehig" sein muessen.
 
 ggf. nur bei Producer, damit man unter Kontrolle hat, in welchem Preis/Qualitätssegment das Ergebnis ist (Template vor Produktion manipulieren? dann kann man ja feste Werte mitgeben)
 
-# KI
-
-* sollte auf aktuellen Sammy reagieren (derzeit schon partiell auf Newssammy)
-* Eigenproduktion
-* Raumanmietung
-* Filmauktionen
-* Filme verkaufen (Basis durch mcs geschaffen)
-* Sendemasten verkaufen
-* Raeume kuendigen falls zu teuer
-* Berücksichtigung Live/Call-In/Ausstrahlungszeitbeschränkung
-
 # Mehrspielermodus:
 
 * Lockstep
@@ -100,6 +89,8 @@ https://www.gamezworld.de/phpforum/viewtopic.php?pid=87777#p87777
 Ausgangssituation Sender/Kabelnetz bei Startjahr viel größer als 1985, da dann wesentlich weniger Zuschauer über Antenne angebunden sind.
 
 (DVB-T/Streaming als Kanäle ergänzen?)
+
+-> erster Ansatz imlpementiert - Antennenradius unterschiedlich, abhängig vom Startjahr
 
 ## Zuschauerbonus für Serien
 

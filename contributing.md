@@ -41,6 +41,7 @@ Diesen Menüpunkt sieht man unmittelbar bei Spielstart.
 * einfache "Animationen" für Zuschauergruppen (Beine schlenkern, Popcorn essen, stricken...) ausdenken (finaler Einbau erfordert auch Programmanpassungen)
 * Bilder für Bettys Stimmung (neutral, freundlich, übellaunig) (Einbau erfordert auch Programmanpassungen)
 * (Bilder für alle Programmgenre; alternative Bilder je nach Qualität der Sendung?)
+* "Gewonnen"-Bild; wenn es mal ein Spielziel (Betty 100%, Image 90% nach 35 Tage) geben sollte...
 
 ## Räume
 

@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Todos](Todo)
   * [Beitragen ohne Programmieren](contributing)
+  * [KI-Todos](KI-Todo)
 * Implementierung
   * [Sendungsattraktivität](Sendungsattraktivität)
   * [Derzeitige Spielfakten](Derzeitige-SpielFakten)
