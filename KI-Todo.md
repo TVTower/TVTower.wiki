@@ -14,7 +14,7 @@ An vielen Stellen im KI-Code sind vorgenommene Anpassungen mit TODO gekennzeichn
 
 ## Budgetplanung
 
-Im aktuellen Ansatz weist sich jeder Task einen Budgetfaktor zu, gibt ein benötigtes Investitionsbudget an und kennt seine Fixkosten.
+Im ursprünglichen Ansatz weist sich jeder Task einen Budgetfaktor zu, gibt ein benötigtes Investitionsbudget an und kennt seine Fixkosten.
 Das verfügbare Geld wird dann unter Berücksichtigung der Fixkosten entsprechend der Faktoren auf alle Tasks verteilt.
 Dieser Ansatz hat den Nachteil dass durch die Verteilung des Geldes ggf. weder ein Film gekauft, noch ein Sender gebaut wird, obwohl genug Geld für eins der beiden vorhanden wäre.
 
@@ -27,7 +27,10 @@ Auch in diesem Ansatz können unterschiedliche Strategien (Fundusaufbau, Sendera
 * bei Schulden zu Beginn des Tages nicht sofort Kredit aufnehmen? Rausschmiss droht ja erst nach 2 Tagen. Erst morgens, wenn man unbedingt Nachrichten braucht.
 * Kreditaufnahme als Strategie (ich brauche einen Film, will einen Sender kaufen)
 * ggf. mehr Geld für Kreditrückzahlung verwenden (Reduzierung der Fixkosten), wenn man gerade nichts anderes mit dem Geld machen will
-* statt zusätzlichem Fixkostensparanteil eine Risikorücklage wegen Werbung, die am selben Tag endet (drohende Vertragsstrafen)
+
+Nach Version 0.7.2 wurde schon das Investitionsbudget und die Risikorücklage entfernt.
+Potentielle Vertragsstrafen werden als Fixkosten berücksichtigt.
+Auf diese Weise steht mehr des verfügbaren Geldes für die Einzelbudgets zur Verfügung und wird früher verwendet.
 
 ## Sendungsplanung
 
@@ -64,14 +67,13 @@ Wichtig wäre auch, dass Entscheidungen den aktuellen Filmzustand berücksichtig
 
 Eine wichtige erste Umbaumaßnahme war die Berücksichtigung der Filmqualität beim Kauf, d.h. dass nicht vorrangig nach Preis gekauft wurde, wodurch der Fundus eine geringere Durchschnittsqualität hatte.
 
-* auch hier Investitionsbudget verwenden
 * nach dem Umbau wird fast immer das gesamte verfügbare Budget verwendet, ggf. kann hier wieder zurückgerudert werden
 * bessere Berücksichtigung des Genres beim Kauf (aktuell fest eingebaut)
 * ggf. "Notkauf" wenn bestimmte Werbung geschafft werden muss
 * noch bessere Koordination (Budgetverteilung/Reichweitelevelerhöhung)
 * Bei der Strategie muss berücksichtigt werden, dass für einen Ausbau in ein anderes Bundesland wegen der Lizenzen hohe Rücklagen gebildet werden müssen - aufpassen, dass dann nicht "zu teure" Filme gekauft werden
 * Status über Filme mit schlechter Einschaltquote führen, diese dann abstoßen
-
+* Berücksichtiung von Flags (insb. Kultur) bei Kauf und Verkauf
 
 ## Senderkauf
 
@@ -80,6 +82,7 @@ Mit jedem Reichweitelevel werden die Programme aber (z.T. erheblich) teurer.
 
 * je nach Ausbau-Prio unterschiedlich hohe Mindestzahlen an Programmen, bevor man in das nächste Level eintreten darf
 * keine zwei Käufe direkt hintereinander, da sonst maxReachIncrease nicht hilft einen Levelsprung zu verhindern; alternativ die in Bau befindlichen Sender in die maxReachIncrease-Berechnung einbeziehen
+* übertriebenes Hochbieten bei den Auktionen verhindern
 
 ## Raumtafel/Terrorist
 
