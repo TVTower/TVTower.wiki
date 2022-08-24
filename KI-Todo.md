@@ -24,8 +24,7 @@ Auch in diesem Ansatz können unterschiedliche Strategien (Fundusaufbau, Sendera
 
 * berücksichtigen, dass im Laufe des Tages noch Werbeeinnahmen kommen (Geld früher freigeben); z.T. ist das schon dadurch gegeben, dass die Fixkosten über den Tag nur anteilig zurückgehalten werden
 * Budget nur für Nachrichten, alles andere sind zentral gesteuerte "Investitionen"?
-* bei Schulden zu Beginn des Tages nicht sofort Kredit aufnehmen? Rausschmiss droht ja erst nach 2 Tagen. Erst morgens, wenn man unbedingt Nachrichten braucht.
-* Kreditaufnahme als Strategie (ich brauche einen Film, will einen Sender kaufen)
+* Kreditaufnahme als Strategie (ich brauche einen Film, will einen Sender kaufen); Prototy Kreditneuaufnahme umgesetzt, (wenn alter abbezahlt ist), dadurch schon jetzt mehr Geld für Investitionen auch ohne zentrale Budgetplanung
 * ggf. mehr Geld für Kreditrückzahlung verwenden (Reduzierung der Fixkosten), wenn man gerade nichts anderes mit dem Geld machen will
 
 Nach Version 0.7.2 wurde schon das Investitionsbudget und die Risikorücklage entfernt.
@@ -41,13 +40,16 @@ Die stattdessen gesendeten können sich nicht erholen und später noch bessere E
 * (korrekte) Berücksichtigung der Abweichung bei der Zuschauerschätzung für den ersten Block für die Nachfolgeschätzung des zweiten
 * wenn ein Programm zweimal am selben Tag geplant wird, berücksichtigt die Zuschauerschätzung nicht den Aktualitätsverlust der ersten Ausstrahlung
 * Programmplanung insb. auch anhand der Werbung, die noch geschafft werden muss (klappt aktuell nicht immer); ggf. rechteitig einen passenden Film kaufen lassen
-* keine feste "Qualitätslevel" - abhängig von aktuellem Fundus anpassen (#539: 35 Filme, einige 100x gesendet, andere noch nie)
+* keine feste "Qualitätslevel" - abhängig von aktuellem Fundus anpassen (#539: 35 Filme, einige 100x gesendet, andere noch nie); Verbesserung schon dadurch, dass zwei Levelblöcke je nach Anzahl der Filme eingeführt werden -> Levelwerte dynamisch bestimmen!
 * bei genügend Lizenzen Aktualität erholen lassen - nur "max"-Filme senden
 * erst gutes Prime-Programm festlegen, dann Rest auffüllen
 * für Level/Attraktivität für eine Ausstrahlungszeit das Genre berücksichtigen (Statistik über Zuschauerquote bzgl. Genre+Zeit führen)
 * Filme, die konstant schlecht abschneiden (unabhängig von Qualität) abstoßen
 * ggf. zunächst auswählen, welche Filme heute gesendet werden sollen und die dann auf die Slots aufteilen (Problem zu schaffende Werbung)
 * Berücksichtigung von Live-Ausstrahlungszeiten, Ausstrahlungszeitbegrenzungen
+
+Das komplette Umbauen der Sendungsplanung ist ein Riesenaufwand.
+Zunächst kleine Anpassungen.
 
 ## Werbebeschaffung
 
@@ -57,6 +59,7 @@ Langfristig sollte die KI solche "Regeln" selbst finden bzw. die Werte aufgrund 
 
 Wichtig wäre auch, dass Entscheidungen den aktuellen Filmzustand berücksichtigt (habe ich überhaupt Programme, mit denen die überzähligen Werbeblöcke in den nächsten Tagen erfüllt werden können).
 
+* weniger "schwierige" Werbung mit vielen Blöcken in den Anfangstagen (keine Filme, um weitere Slots zu schaffen) - ignorieren und nächstbeste Alternative nehmen
 * Laufzeit muss "gekürzt" werden, wenn die Werbung gar nicht am selben Tag gesendet werden kann
 * wenn Werbung geholt wurde, Schedule-Task höher priorisieren
 * wenn man eine Werbung geholt hat, aber noch Requisitions übrig sind, gleich nochmal in die Agentur (aufgefüllt)
@@ -67,6 +70,7 @@ Wichtig wäre auch, dass Entscheidungen den aktuellen Filmzustand berücksichtig
 
 Eine wichtige erste Umbaumaßnahme war die Berücksichtigung der Filmqualität beim Kauf, d.h. dass nicht vorrangig nach Preis gekauft wurde, wodurch der Fundus eine geringere Durchschnittsqualität hatte.
 
+* grundsätzliches Thema sind die direkt bei Spielstart gekauften Filme, da die einen extrem starken Einfluss auf das gesamte Spiel haben
 * nach dem Umbau wird fast immer das gesamte verfügbare Budget verwendet, ggf. kann hier wieder zurückgerudert werden
 * bessere Berücksichtigung des Genres beim Kauf (aktuell fest eingebaut)
 * ggf. "Notkauf" wenn bestimmte Werbung geschafft werden muss
@@ -77,23 +81,21 @@ Eine wichtige erste Umbaumaßnahme war die Berücksichtigung der Filmqualität b
 
 ## Senderkauf
 
-Auch bei einer Strategie "Vorrangig Senderausbau" muss der verfügbare Filmfundus berücksichtigt werden, da die laufenden Kosten nur durch Werbeeinnahmen mit ausgestrahlten Programmen bestritten werden können.
-Mit jedem Reichweitelevel werden die Programme aber (z.T. erheblich) teurer.
+Ist schon ziemlich verbessert worden...
 
-* je nach Ausbau-Prio unterschiedlich hohe Mindestzahlen an Programmen, bevor man in das nächste Level eintreten darf
-* keine zwei Käufe direkt hintereinander, da sonst maxReachIncrease nicht hilft einen Levelsprung zu verhindern; alternativ die in Bau befindlichen Sender in die maxReachIncrease-Berechnung einbeziehen
-* übertriebenes Hochbieten bei den Auktionen verhindern
+* Ausbau beenden (Budget 0), wenn 90% Reichweite erreicht wurden
 
 ## Raumtafel/Terrorist
 
 In der ursprüngliche Fassung, ist die KI zu bestimmten Zeiten gefühlt ständig zur Raumtafel gerannt und hat Änderungen vorgenommen.
 Durch die langen Wege zurück ins Büro kam es dann oft zu Werbeausfällen, da die Programmplanung nicht mehr rechtzeitig angepasst werden konnte, was besonders zur Hauptsendezeit sehr teuer ist.
-Das wurde in der ersten Anpassung ziemlich drastisch eingeschränkt und muss wieder mehr durch den Character der KI gesteuert werden.
 
-* Prüfung des Raumtafelzustands ist auch am Fahrstuhl möglich; d.h. gehe zunächst zum Fahrstuhl, prüfe die Schilder und entscheide dann, ob zur Raumtafel gegangen werden muss
-* Umhängen nicht sofort bei erstem Erhöhen des Terrorlevel.
-* Gefühlt ist der KI die Raumtafel egal, wenn die Nachricht "Terrorist unterwegs" kommt. Aber gerade jetzt könnte man noch schnell die Tafel umhängen. Vorher ist es wahrscheinlich, dass die Aktion sinnlos war, weil jemand anderes nach mir nochmal zur Raumtafel geht.
-* Rückbau der drastischen "Entpriorisierung" des Tasks
+Mittlerweile findet eine Prüfung am Fahrstuhl statt und es wird seltener zur Raumtafel gegangen.
+Werbeausfälle werden dadurch aber noch nicht vollständig verhindert.
+
+* Nochmal prüfen: Terrorlevel, bei Nachricht "Terrorist gesichtet"; gerade jetzt könnte nochmal umgehängt werden.
+* "Aufräumen" wenn menschlicher Spieler neues Studio freiräumen will
+* selbst größeres Studio vorbereiten
 
 ## Nachrichten
 
@@ -108,8 +110,6 @@ Abgesehen davon gab es bislang keine Anpassungen.
 
 ## neue Funktionen
 
-* Eigenproduktionen
-* Sammy aktiv berücksichtigen
 * Bettygeschenke
 * Studios anmieten
 * Sendemastverkauf, wenn Unterhaltskosten zu hoch werden

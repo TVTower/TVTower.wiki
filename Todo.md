@@ -90,7 +90,7 @@ Ausgangssituation Sender/Kabelnetz bei Startjahr viel größer als 1985, da dann
 
 (DVB-T/Streaming als Kanäle ergänzen?)
 
--> erster Ansatz imlpementiert - Antennenradius unterschiedlich, abhängig vom Startjahr
+-> erster Ansatz imlpementiert - Antennenradius unterschiedlich, abhängig vom Startjahr; kleiner Kabelvertrag falls Mindestzuschauerzahl mit Antenne nicht erreicht wird
 
 ## Zuschauerbonus für Serien
 
