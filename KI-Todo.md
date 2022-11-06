@@ -10,7 +10,9 @@ An vielen Stellen im KI-Code sind vorgenommene Anpassungen mit TODO gekennzeichn
 
 ## KI-Framework grundsätzlich
 
-* Prüfung von Taskunterbrechung. Bsp. ich bin in meiner Büroebene und mein aktueller Task schickt mich zur Raumtafel, die Zeit wechselt auf X:05 und die aktuellen Werbeanforderungen sind nicht erfüllt. Die Neupriorisierung der Tasks sagt, ich sollte die Programmplanung machen. Das soll aber nicht erst passieren, wenn der Raumtafeltask abgeschlossen ist (zweimal Warten auf Fahrstuhl - möglicherweise schon zu spät).
+* ggf. Einführung Strategie-Task für koordinierte Budgetverteilung und Prioritätsanalyse; lohnt es sich schon wieder zur Werbeagentur zu gehen...
+* Taskunterbrechung ist grundsätzlich möglich; funktioniert sie aber richtig? Würde man es noch rechtzeitig zurück ins Büro schaffen
+* Zufallswerte nicht einmalig ermittel (dauerhafter Nachteil, wenn Wert schlecht)
 
 ## Budgetplanung
 
@@ -24,8 +26,7 @@ Auch in diesem Ansatz können unterschiedliche Strategien (Fundusaufbau, Sendera
 
 * berücksichtigen, dass im Laufe des Tages noch Werbeeinnahmen kommen (Geld früher freigeben); z.T. ist das schon dadurch gegeben, dass die Fixkosten über den Tag nur anteilig zurückgehalten werden
 * Budget nur für Nachrichten, alles andere sind zentral gesteuerte "Investitionen"?
-* Kreditaufnahme als Strategie (ich brauche einen Film, will einen Sender kaufen); Prototy Kreditneuaufnahme umgesetzt, (wenn alter abbezahlt ist), dadurch schon jetzt mehr Geld für Investitionen auch ohne zentrale Budgetplanung
-* ggf. mehr Geld für Kreditrückzahlung verwenden (Reduzierung der Fixkosten), wenn man gerade nichts anderes mit dem Geld machen will
+* Kreditaufnahme als Strategie (ich brauche einen Film, will einen Sender kaufen); Prototyp Kreditneuaufnahme umgesetzt, (wenn alter abbezahlt ist), dadurch schon jetzt mehr Geld für Investitionen auch ohne zentrale Budgetplanung
 
 Nach Version 0.7.2 wurde schon das Investitionsbudget und die Risikorücklage entfernt.
 Potentielle Vertragsstrafen werden als Fixkosten berücksichtigt.
@@ -34,22 +35,21 @@ Auf diese Weise steht mehr des verfügbaren Geldes für die Einzelbudgets zur Ve
 ## Sendungsplanung
 
 Eine zentrale erste Anpassung der Sendungsplanung war das Deaktivieren von Infomercials.
-Noch immer werden selbst bei ausreichendem Fundus nicht immer die Filme mit maximaler Aktualität gewählt.
-Die stattdessen gesendeten können sich nicht erholen und später noch bessere Ergebnisse liefern.
+Erste Schritte in Richtung Filme erholen lassen sind getan
 
-* (korrekte) Berücksichtigung der Abweichung bei der Zuschauerschätzung für den ersten Block für die Nachfolgeschätzung des zweiten
-* wenn ein Programm zweimal am selben Tag geplant wird, berücksichtigt die Zuschauerschätzung nicht den Aktualitätsverlust der ersten Ausstrahlung
-* Programmplanung insb. auch anhand der Werbung, die noch geschafft werden muss (klappt aktuell nicht immer); ggf. rechteitig einen passenden Film kaufen lassen
-* keine feste "Qualitätslevel" - abhängig von aktuellem Fundus anpassen (#539: 35 Filme, einige 100x gesendet, andere noch nie); Verbesserung schon dadurch, dass zwei Levelblöcke je nach Anzahl der Filme eingeführt werden -> Levelwerte dynamisch bestimmen!
-* bei genügend Lizenzen Aktualität erholen lassen - nur "max"-Filme senden
-* erst gutes Prime-Programm festlegen, dann Rest auffüllen
-* für Level/Attraktivität für eine Ausstrahlungszeit das Genre berücksichtigen (Statistik über Zuschauerquote bzgl. Genre+Zeit führen)
+* kein Programm zweimal im selben Planungslauf planen (Zuschauervorhersage wird falsch sein)
+* Risikofaktor reduzieren, wenn Terrorist aktiv ist (Werbeausfall verhindern
+* Risikofaktor anhand von Zeit und Genre "lernen"
+* Einschaltquote prüfen, schlechte Lizenzen früher abstoßen; Statistik für Genre+Zeit aufbauen
 * Filme, die konstant schlecht abschneiden (unabhängig von Qualität) abstoßen
+* für Level/Attraktivität für eine Ausstrahlungszeit das Genre berücksichtigen (Statistik über Zuschauerquote bzgl. Genre+Zeit führen)
+
+schwerer umzusetzen (mehr Umbau nötig)
+
+* Programmplanung insb. auch anhand der Werbung, die noch geschafft werden muss (klappt aktuell nicht immer); ggf. rechteitig einen passenden Film kaufen lassen
+* erst gutes Prime-Programm festlegen, dann Rest auffüllen
 * ggf. zunächst auswählen, welche Filme heute gesendet werden sollen und die dann auf die Slots aufteilen (Problem zu schaffende Werbung)
 * Berücksichtigung von Live-Ausstrahlungszeiten, Ausstrahlungszeitbegrenzungen
-
-Das komplette Umbauen der Sendungsplanung ist ein Riesenaufwand.
-Zunächst kleine Anpassungen.
 
 ## Werbebeschaffung
 
@@ -57,10 +57,11 @@ Ein Hauptknackpunkt vor der ersten Anpassung waren Prime-Werbungen, die nicht er
 Das wurde durch fest eingebaute Schwellwerte und Bedingungen entschärt.
 Langfristig sollte die KI solche "Regeln" selbst finden bzw. die Werte aufgrund eigener Statistiken anpassen.
 
-Wichtig wäre auch, dass Entscheidungen den aktuellen Filmzustand berücksichtigt (habe ich überhaupt Programme, mit denen die überzähligen Werbeblöcke in den nächsten Tagen erfüllt werden können).
+Wichtig wäre (weiterhin), dass Entscheidungen den aktuellen Filmzustand berücksichtigt (habe ich überhaupt Programme, mit denen die überzähligen Werbeblöcke in den nächsten Tagen erfüllt werden können).
 
-* weniger "schwierige" Werbung mit vielen Blöcken in den Anfangstagen (keine Filme, um weitere Slots zu schaffen) - ignorieren und nächstbeste Alternative nehmen
-* Laufzeit muss "gekürzt" werden, wenn die Werbung gar nicht am selben Tag gesendet werden kann
+* weniger "schwierige" Werbung mit vielen Blöcken in den Anfangstagen (keine Filme, um weitere Slots zu schaffen) - ignorieren und nächstbeste Alternative nehmen; erste Daten (Anzahl Blocks mit maximaler Aktualität) wären verfügbar
+* nicht Anzahl Tage sondern Anzahl möglicher Werbeslots (nach Level der Werbung) als Grundlage nehmen
+* keine Verschwendung von Slots, wenn die Werbung gar nicht mehr am selben Tag gesendet werden kann
 * wenn Werbung geholt wurde, Schedule-Task höher priorisieren
 * wenn man eine Werbung geholt hat, aber noch Requisitions übrig sind, gleich nochmal in die Agentur (aufgefüllt)
 * nochmal prüfen, dass nicht zu viel Schrottwerbung geholt wird
@@ -71,19 +72,20 @@ Wichtig wäre auch, dass Entscheidungen den aktuellen Filmzustand berücksichtig
 Eine wichtige erste Umbaumaßnahme war die Berücksichtigung der Filmqualität beim Kauf, d.h. dass nicht vorrangig nach Preis gekauft wurde, wodurch der Fundus eine geringere Durchschnittsqualität hatte.
 
 * grundsätzliches Thema sind die direkt bei Spielstart gekauften Filme, da die einen extrem starken Einfluss auf das gesamte Spiel haben
-* nach dem Umbau wird fast immer das gesamte verfügbare Budget verwendet, ggf. kann hier wieder zurückgerudert werden
+* nach dem Umbau wird fast immer das gesamte verfügbare Budget verwendet; hier kann und muss wieder zurückgerudert werden (insb. für Spielerbankrott - nicht alles für teure Filme ausgeben)
 * bessere Berücksichtigung des Genres beim Kauf (aktuell fest eingebaut)
+* Auktionen in ersten Tage vermeiden?
+* wenn kein Film gefunden, billigen kaufen, nochmal schauen und billigen wieder verkaufen
+* wenn Fundus groß genug, öfter schlechte Filme verkaufen
 * ggf. "Notkauf" wenn bestimmte Werbung geschafft werden muss
-* noch bessere Koordination (Budgetverteilung/Reichweitelevelerhöhung)
-* Bei der Strategie muss berücksichtigt werden, dass für einen Ausbau in ein anderes Bundesland wegen der Lizenzen hohe Rücklagen gebildet werden müssen - aufpassen, dass dann nicht "zu teure" Filme gekauft werden
+* noch bessere Koordination (Budgetverteilung/Reichweitelevelerhöhung; Strategietask)
 * Status über Filme mit schlechter Einschaltquote führen, diese dann abstoßen
-* Berücksichtiung von Flags (insb. Kultur) bei Kauf und Verkauf
 
 ## Senderkauf
 
 Ist schon ziemlich verbessert worden...
 
-* Ausbau beenden (Budget 0), wenn 90% Reichweite erreicht wurden
+* Prüfung unrentabler Antennen; aktuell noch kein Verkauf
 
 ## Raumtafel/Terrorist
 
@@ -103,10 +105,20 @@ Ziel der ersten Umbaumaßnahmen war, ständige Änderungen in den Abonnements zu
 Diese Wechsel kosten viel Geld ohne positive Effekte.
 Abgesehen davon gab es bislang keine Anpassungen.
 
-* keine feste Reihenfolge der Kategorien!! (insb. Kultur könnte für den Kultur-Sammy die Chancen erhöhen)
+* keine feste Reihenfolge der Kategorien!!
 * Wechsellogik weniger fest implementiert und mehr von der KI-Strategie abhängig machen
 * Budget eher für Einzelnachrichten, Abonnement=Investition (mit anschließenden Fixkosten)
 * Priorisierung der Tageszeit für den Nachrichtenkauf
+
+## Eigenproduktionen
+
+KI-Eigenproduktionen sind ab Version 0.7.4 implementiert.
+Minimale Sammy-Berücksichtigung ist eingebaut.
+Aktueller Ablauf ist, ein halbwegs passendes Drehbuch zu kaufen, die Planung vorzunehmen und zu produzieren.
+In dieser Zeit wird kein weiteres Drehbuch geholt (auch wenn es gerade ein tolles gäbe).
+
+* häufiger zur Drehbuchagentur; Drehbuch kaufen aber noch nicht produzieren; ggf. gegen besseres "tauschen"
+* kein Drehbuch gefunden? billiges kaufen und nochmal schauen
 
 ## neue Funktionen
 

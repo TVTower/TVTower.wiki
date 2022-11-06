@@ -1,14 +1,6 @@
 Die Todos wurden aus der TODO.txt im Repository ins Wiki verschoben und etwas umstrukturiert.
 Hier können Ideen gesammelt werden, die noch nicht konkret genug für ein Ticket sind.
 
-# Spielziel/Missionen
-
-* grundsätzlich Spielziel erreichen
-* Betty heiraten
-* X Millionen Gewinn
-* x% der Zuschauer erreichen
-* innerhalb von x Tagen ...
-
 # Werbung
 
 * Imageverlust moeglich
