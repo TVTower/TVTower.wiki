@@ -5,6 +5,8 @@ Beobachtungen zu unterschiedlichen Themengebieten wurden in Tickets zusammengefa
 
 Für die Version 0.8.2, in der insb. die Erholung der Filmaktualität viel länger dauert, wurden Änderungen beim Filmkauf vorgenommen.
 
+Für die Version 0.8.4 wurden insb. Änderungen für Serienkauf, Eigenproduktionen, Nachrichtenausstrahlung und das späte Spiel nach der initialen Ausbauphase vorgenommen
+
 Die verbliebenen Punkte bzw. grundsätzliche Betrachtungen werden nun hier gesammelt, damit in der Liste der offenen Tickets nur konkrete, tatsächlich umzsetzende Punkte liegen.
 
 An vielen Stellen im KI-Code sind vorgenommene Anpassungen mit TODO gekennzeichnet, damit nochmal eine Prüfung der Umsetzung erfolgen kann.
@@ -14,7 +16,6 @@ An vielen Stellen im KI-Code sind vorgenommene Anpassungen mit TODO gekennzeichn
 ## KI-Framework grundsätzlich
 
 * ggf. Einführung Strategie-Task für koordinierte Budgetverteilung und Prioritätsanalyse; lohnt es sich schon wieder zur Werbeagentur zu gehen...
-	* für die (kommende) Version 0.8.3 wurde der Filmkauf so angepasst, dass gute Filme nur gekauft werden, wenn es wenige aktuelle Prime-Programme gibt; der Senderausbau geht dadurch viel schneller, da weniger Geld in Filmen gebunden wird (die dann nicht gesendet werden)
 * Taskunterbrechung ist grundsätzlich möglich; funktioniert sie aber richtig? Würde man es noch rechtzeitig zurück ins Büro schaffen
 * Zufallswerte nicht einmalig ermittel (dauerhafter Nachteil, wenn Wert schlecht)
 
@@ -60,7 +61,8 @@ schwerer umzusetzen (mehr Umbau nötig)
 * Programmplanung insb. auch anhand der Werbung, die noch geschafft werden muss (klappt aktuell nicht immer); ggf. rechteitig einen passenden Film kaufen lassen
 * erst gutes Prime-Programm festlegen, dann Rest auffüllen
 * ggf. zunächst auswählen, welche Filme heute gesendet werden sollen und die dann auf die Slots aufteilen (Problem zu schaffende Werbung)
-* Berücksichtigung von Live-Ausstrahlungszeiten, Ausstrahlungszeitbegrenzungen (auch beim Kauf)
+* Berücksichtigung von Live-Ausstrahlungszeiten, Ausstrahlungszeitbegrenzungen
+	* beim Kauf werden solche Sendungen aktuell ignoriert
 
 ## Werbebeschaffung
 
@@ -135,7 +137,7 @@ Werbeausfälle werden dadurch aber noch nicht vollständig verhindert.
 
 Ziel der ersten Umbaumaßnahmen war, ständige Änderungen in den Abonnements zu verhindern.
 Diese Wechsel kosten viel Geld ohne positive Effekte.
-Abgesehen davon gab es bislang keine Anpassungen.
+Hier wurde für die Verion 0.8.4 nochmal nachgebessert.
 
 * keine feste Reihenfolge der Kategorien!!
 * Wechsellogik weniger fest implementiert und mehr von der KI-Strategie abhängig machen
@@ -147,14 +149,17 @@ Abgesehen davon gab es bislang keine Anpassungen.
 KI-Eigenproduktionen sind ab Version 0.7.4 implementiert.
 Minimale Sammy-Berücksichtigung ist eingebaut.
 Aktueller Ablauf ist, ein halbwegs passendes Drehbuch zu kaufen, die Planung vorzunehmen und zu produzieren.
-In dieser Zeit wird kein weiteres Drehbuch geholt (auch wenn es gerade ein tolles gäbe).
+Für die Verion 0.8.4 wurden hier größere Änderungen vorgenommen.
+
+Grundsätzlich würde die KI auch weitere (größere) Studios anmieten und mehrere Produktionen gleichzeitig durchführen.
+Neben Filmen und Serien werden auch Drehbücher mit mehreren möglichen Produktionen gekauft.
 
 * häufiger zur Drehbuchagentur; Drehbuch kaufen aber noch nicht produzieren; ggf. gegen besseres "tauschen"
 * kein Drehbuch gefunden? billiges kaufen und nochmal schauen
 * bessere Budgetplanung
 	* keine Serien produzieren, wenn es gerade schlecht läuft (hohe Kosten, Bankrott-Risiko)
+	* bei  Mehrfachproduktionen Einspielergebnis für die Planung berücksichtigen, ggf. schlechte Drehbücher abstoßen
 
 ## neue Funktionen
 
-* Studios anmieten + mit mehreren Eigenproduktionen umgehen können
 * Bettygeschenke
